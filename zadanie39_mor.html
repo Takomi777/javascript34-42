@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+</head>
+<body>
+    <div style="color:green;">MENU:</div>
+    <div style="color:red;">1-CZERWONY</div>
+    <div style="color:blue;">2-NIEBIESKI</div>
+    <input type="button" name="morawski" value="Sprawdź" onclick="fun_mor()" />
+<script>
+function fun_mor() {
+    var opcja_dana_mor = prompt("Podaj kolor", "");
+    if(opcja_dana_mor == "1" || opcja_dana_mor.toLowerCase() == "czerwony") {
+        document.write('<font color="red" size="7">wczytałeś kolor czerwony</font><br />');
+    } else if(opcja_dana_mor == "2" || opcja_dana_mor.toLowerCase() == "niebieski") {
+        document.write('<font color="blue" size="1">wczytałeś kolor niebieski</font><br />');
+    }
+}
+</script>
+</body>
+</html>

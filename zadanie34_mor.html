@@ -1,0 +1,27 @@
+<script type="text/javascript">
+function UserView(user) {
+    this.user = user;
+    this.dom = document.createElement('li');
+    
+    var img = document.createElement('img');
+    img.src = this.user.avatarUrl;
+    img.style.width = "50px";
+    img.style.borderRadius = "50%";
+    
+    var link = document.createElement('a');
+    link.href = "mailto:" + this.user.email;
+    link.innerHTML = this.user.email;
+    link.style.marginLeft = "10px";
+    
+    this.dom.appendChild(img);
+    this.dom.appendChild(link);
+}
+
+UserView.prototype.refresh = function() {
+    var img = this.dom.querySelector('img');
+    var link = this.dom.querySelector('a');
+    img.src = this.user.avatarUrl;
+    link.href = "mailto:" + this.user.email;
+    link.innerHTML = this.user.email;
+};
+</script>
